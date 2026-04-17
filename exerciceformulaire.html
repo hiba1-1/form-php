@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <html>
+        <form action="formulairee.php" method="post">
+
+            <fieldset>
+            <legend>vos donnees personnelles  </legend>
+            
+            nom<input type="text"  name="nn"><br>
+            prenom<input type="text" name="pp"><br>
+            date de naissance<input type="date" name="date"><br>
+            <fieldset>
+            <legend>lieu de naissance</legend>
+            <input type="radio" name="ff" value="fes">fes
+            <input type="radio" name="ff" value="meknes">meknes
+            <input type="radio" name="ff" value="ifrane">ifrane
+            </fieldset>
+            adress postal<textarea name="adresspo" ></textarea><br>
+            adress electronique<input type="text" name="adressele"><br>
+            page personnelle<input type="text" name="page"><br>
+            telephone poratable<input type="text" name="tele"><br>
+            semetre<select name="semetre" >
+                <option value="s1">s1</option>
+                <option value="s2">s2</option>
+                <option value="s3">s3</option>
+                <option value="s4">s4</option>
+            </select><br>
+            niveau en html<input type="range" name="niveau"><br>
+            <fieldset>
+                <legend>connaissance</legend>
+                <input type="checkbox" name="css[]" value="html">HTML
+                <input type="checkbox" name="css[]" value="css">css
+                <input type="checkbox" name="css[]" value="javascript">javascript
+                <input type="checkbox" name="css[]" value="php">php <br>
+                
+            </fieldset>
+            <input type="submit" value="envoyer" >
+            <input type="reset" value="reinitialiser">
+            </fieldset>
+        </form>
+    </html>
+</body>
+</html>
